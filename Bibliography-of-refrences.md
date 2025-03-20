@@ -1,0 +1,18 @@
+I used Magic School AI and sent my whole code as the chat. It gave me ideas to improve the code: 
+
+Add Best Price for Budget Function
+
+I notice you have a comment for this function but haven't implemented it yet
+This could compare different products based on their unit price
+Format the Output
+
+The unit price result could be formatted to show currency and proper decimal places
+Add labels to clarify what the result represents (e.g., "Price per gram: $X.XX")
+Input Validation
+
+Add error handling for non-numeric inputs
+Handle zero values for grams to prevent division by zero
+Multiple Item Comparison
+
+Add functionality to compare multiple items side by side
+Perhaps a list to store and display multiple calculations
