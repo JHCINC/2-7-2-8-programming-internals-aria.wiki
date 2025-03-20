@@ -1,4 +1,4 @@
-I used Magic School AI and sent my whole code as the chat. It gave me ideas to improve the code: 
+I used Magic School AI and sent my whole code as the chat. It gave me ideas to improve the code, most of them I was going to just hadn't gotten to it yet: 
 
 Add Best Price for Budget Function
 
