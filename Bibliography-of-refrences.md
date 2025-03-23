@@ -16,3 +16,6 @@ Multiple Item Comparison
 
 Add functionality to compare multiple items side by side
 Perhaps a list to store and display multiple calculations
+
+https://www.geeksforgeeks.org/how-to-clear-the-entry-widget-after-button-press-in-tkinter/
+I used this website geeksforgeeks to figure out how to clear the entry box so that multiple products could be put into the entry boxes.
