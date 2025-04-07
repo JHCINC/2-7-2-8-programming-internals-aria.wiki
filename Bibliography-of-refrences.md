@@ -19,3 +19,6 @@ Perhaps a list to store and display multiple calculations
 
 https://www.geeksforgeeks.org/how-to-clear-the-entry-widget-after-button-press-in-tkinter/
 I used this website geeksforgeeks to figure out how to clear the entry box so that multiple products could be put into the entry boxes.
+
+https://pythonassets.com/posts/drop-down-list-combobox-in-tk-tkinter/#google_vignette
+I used this website pythonassets to code a drop down combobox.
