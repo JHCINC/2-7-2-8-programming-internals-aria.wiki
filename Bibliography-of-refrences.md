@@ -22,3 +22,6 @@ I used this website geeksforgeeks to figure out how to clear the entry box so th
 
 https://pythonassets.com/posts/drop-down-list-combobox-in-tk-tkinter/#google_vignette
 I used this website pythonassets to code a drop down combobox.
+
+https://docs.python.org/3/library/tkinter.messagebox.html#module-tkinter.messagebox
+I used this to do a message box when the status label didnt work.
