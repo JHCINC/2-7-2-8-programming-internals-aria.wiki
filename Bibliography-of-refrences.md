@@ -28,3 +28,6 @@ I used this to do a message box when the status label didnt work.
 
 https://www.codewof.co.nz/style/python3/
 I used the codewof pep8 checker.
+
+https://www.askpython.com/python-modules/tkinter/drawing-lines#:~:text=For%20creating%20lines%20on%20our,and%20orientation%20of%20the%20line.
+I used this website to help me add a line to seperate input from output.
