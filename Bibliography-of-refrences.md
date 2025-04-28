@@ -33,3 +33,9 @@ https://www.askpython.com/python-modules/tkinter/drawing-lines#:~:text=For%20cre
 I used this website to help me add a line to seperate input from output.
 
 I gave the MagicSchool AI the prompt of how to add a seperation line, because I found using the canvas widget difficult.
+
+I used British Dyslexia Association website to make sure my font and size were accesible for dyslexic people.
+https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace/dyslexia-friendly-style-guide
+
+I used Coloring for Colorblindness to make sure the contrasting colour kept their contrast for colourblind people.
+https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40
